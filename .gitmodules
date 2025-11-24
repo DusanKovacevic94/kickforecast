@@ -1,0 +1,6 @@
+[submodule "kickforecast-frontend"]
+	path = kickforecast-frontend
+	url = git@github.com:DusanKovacevic94/kickforecast-frontend.git
+[submodule "kickforecast-backend"]
+	path = kickforecast-backend
+	url = git@github.com:DusanKovacevic94/kickforecats-backend.git
