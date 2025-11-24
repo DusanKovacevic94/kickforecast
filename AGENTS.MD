@@ -44,7 +44,13 @@ KickForecast is a football prediction and analysis platform. It consists of a Fa
 
 ## Development Guidelines
 
-### Running the Project
+### Running with Docker (Recommended)
+- **Start**: `docker-compose up --build`
+- **Frontend**: `http://localhost:3000`
+- **Backend**: `http://localhost:8000`
+- **Database**: Auto-seeded on first run.
+
+### Running Locally (Manual)
 - **Backend**:
     - Install dependencies: `pip install -r requirements.txt`
     - Run server: `uvicorn app.main:app --reload`
@@ -57,9 +63,11 @@ KickForecast is a football prediction and analysis platform. It consists of a Fa
     - Server URL: `http://localhost:3000`
 
 ### Database
-- Use Alembic for all schema changes:
-    - Create migration: `alembic revision --autogenerate -m "message"`
-    - Apply migration: `alembic upgrade head`
+- **Docker**: Managed automatically.
+- **Local**:
+    - Use Alembic for schema changes:
+        - Create migration: `alembic revision --autogenerate -m "message"`
+        - Apply migration: `alembic upgrade head`
 
 ### API Communication
 - The frontend uses a helper function `fetchAPI` in `src/lib/api.ts` to communicate with the backend.
